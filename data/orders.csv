@@ -1,0 +1,10 @@
+order_id,customer_name,order_date,product,quantity,price,region
+1,Ana,2026-11-17,Laptop,1,950.00,Chennai
+2,Ben,2026-11-17,Mouse,2,25.00,Chennai
+2,Ben,2026-11-17,Mouse,2,25.00,Chennai
+3,,2026-11-18,Keyboard,1,45.00,Bengaluru
+4,Cara,2026-11-17,Monitor,1,320.00, Bengaluru
+5,Dan,2026-11-18,Mouse,3,25.00,Chennai
+6,Eli,2026-11-18,Laptop,1,950.00,Bengaluru
+7,Fay,2026-11-18,Keyboard,2,45.00,Chennai
+8,Gus,2026-11-17,Headphones,1,85.00,Hyderabad
